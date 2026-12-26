@@ -2,11 +2,11 @@
 import { createClient } from
 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
-// GANTI DENGAN PROJECT URL SUPABASE KAMU
-const SUPABASE_URL = 'MASUKKAN_PROJECT_URL';
+// SUPABASE PROJECT URL
+const SUPABASE_URL = 'https://uwsjvrpthwnifahvzntu.supabase.co';
 
-// GANTI DENGAN SUPABASE ANON/PUBLISHABLE KEY
-const SUPABASE_KEY = 'MASUKKAN_PUBLISHABLE_KEY';
+// SUPABASE PUBLISHABLE KEY
+const SUPABASE_KEY = 'sb_publishable_2BBBfTAF4y24bSqqloiojw_MCk5Z5Q6';
 
 export const supabase = createClient(
   SUPABASE_URL,
